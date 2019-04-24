@@ -6,4 +6,4 @@ Welcome to the Yollo wiki!
 * [Schema](https://github.com/evaizli/Yollo/wiki/Schema)
 * [Sample State](https://github.com/evaizli/Yollo/wiki/Sample-State)
 * [Frontend Routes and Components]
-* [Backend Routes]
+* [Backend Routes](https://github.com/evaizli/Yollo/wiki/Backend-Routes)
