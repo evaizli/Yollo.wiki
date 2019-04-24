@@ -30,6 +30,8 @@
 | id   | integer     | not null, primary key    |
 | title	|string|	not null |
 | board_id	|integer|	not null, indexed |
+| previous_id	|integer|	not null |
+| next_id	|integer|	not null |
 | created_at	| datetime |	not null |
 | updated_at |	datetime|	not null|
 * `board_id` references `boards`
@@ -43,6 +45,8 @@
 | title	|string|	not null |
 | description   | text     |    |
 | list_id    | integer       | not null, indexed|
+| previous_id | integer | not null |
+| next_id | integer | not null |
 | due_date | datetime |  |
 | create_at   | datetime      | not null   |
 | updated_at   | datetime      | not null   |
