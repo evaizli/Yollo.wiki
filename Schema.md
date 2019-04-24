@@ -1,3 +1,17 @@
+# Database Schema
+## users
+
+## boards 
+
+
+## lists
+
+## cards 
+
+## comments
+
+
+
 # Wiki Page Home
 - [ ] Is the first page you see upon entering the wiki
 - [ ] Contains a welcome message
