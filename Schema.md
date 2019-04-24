@@ -1,39 +1,69 @@
 # Database Schema
 ## users
 
+| column_name | data_type | details |
+| :---         |     :---:      |          ---: |
+| id   | integer     | not null, primary key    |
+| email   | string     | not null, indexd, unique  |
+| password_digest    | string       | not null|
+| session_token | string | not null, indexed, unique |
+| create_at   | datetime      | not null   |
+| updated_at   | datetime      | not null   |
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 ## boards 
 
+| column_name | data_type | details |
+| :---         |     :---:      |          ---: |
+| id   | integer     | not null, primary key    |
+| title	| string |	not null |
+| user_id | integer | not null, indexed |
+| created_at	| datetime |	not null |
+|updated_at |	datetime|	not null|
+* `user_id` references `users`
+* index on `user_id`
 
 ## lists
+| column_name | data_type | details |
+| :---         |     :---:      |          ---: |
+| id   | integer     | not null, primary key    |
+| title	|string|	not null |
+| board_id	|integer|	not null, indexed |
+| created_at	| datetime |	not null |
+| updated_at |	datetime|	not null|
+* `board_id` references `boards`
+* index on `board_id`
+
 
 ## cards 
+| column_name | data_type | details |
+| :---         |     :---:      |          ---: |
+| id   | integer     | not null, primary key    |
+| title	|string|	not null |
+| description   | text     |    |
+| list_id    | integer       | not null, indexed|
+| due_date | datetime |  |
+| create_at   | datetime      | not null   |
+| updated_at   | datetime      | not null   |
+
+* `list_id` references `list`
+* index on `list_id`
+
 
 ## comments
 
+| column_name | data_type | details |
+| :---         |     :---:      |          ---: |
+| id   | integer     | not null, primary key    |
+| user_id	|integer|	not null, indexed|
+| card_id	|integer|	not null, indexed|
+| body	|text|	not null|
+| create_at   | datetime      | not null   |
+| updated_at   | datetime      | not null   |
 
+* `user_id` references `user`
+* `card_id` references `card`
+* index on `user_id`
+* index on `card_id`
 
-# Wiki Page Home
-- [ ] Is the first page you see upon entering the wiki
-- [ ] Contains a welcome message
-- [ ] Contains a link/placeholder for a link to the live page
-- [ ] All links in the right sidebar should contain each wiki page and link to the correct page
-- [ ] Correctly formatted
-    - [ ] each wiki page is listed in bullet points
-    - [ ] all links route the correct page
-    
-# Database Schema
-- [ ] Contains correct datatypes
-- [ ] Contains appropriate constraints/details
-    - [ ] primary key
-    - [ ] not null
-    - [ ] unique
-    - [ ] indexed
-    - [ ] foreign key
-- [ ] Contains bullet points after the table that state which foreign keys will reference to which table, or references to the associations which will be made
-  - [ ] foreign key and table name are lowercased, snake_cased and `back_ticked`
-- [ ] Correctly formatted
-    - [ ] schema is written in a table format
-    - [ ] the table's name are lowercased, snake_cased and `back_ticked`
-    - [ ] the table header column names are bolded
-    - [ ] columns names are lowercased and snaked_cased and `back_ticked`
-Colla
