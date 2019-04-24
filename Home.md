@@ -4,3 +4,6 @@ Welcome to the Yollo wiki!
 
 * [MVP List](https://github.com/evaizli/Yollo/wiki/MVP-list)
 * [Schema](https://github.com/evaizli/Yollo/wiki/Schema)
+* [Sample State]
+* [Frontend Routes and Components]
+* [Backend Routes]
