@@ -1,14 +1,14 @@
 # Database Schema
 ## users
 
-| column_name | data_type | details |
-| :---         |     :---:      |          ---: |
-| id   | integer     | not null, primary key    |
-| email   | string     | not null, indexd, unique  |
-| password_digest    | string       | not null|
-| session_token | string | not null, indexed, unique |
-| create_at   | datetime      | not null   |
-| updated_at   | datetime      | not null   |
+| column_name     | data_type |                   details |
+|-----------------|:---------:|--------------------------:|
+| id              |  integer  |     not null, primary key |
+| email           |   string  | not null, indexed, unique |
+| password_digest |   string  |                  not null |
+| session_token   | string    | not null, indexed, unique |
+| create_at       | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
