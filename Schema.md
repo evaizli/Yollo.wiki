@@ -14,42 +14,40 @@
 
 ## boards 
 
-| column_name | data_type | details |
-| :---         |     :---:      |          ---: |
-| id   | integer     | not null, primary key    |
-| title	| string |	not null |
-| user_id | integer | not null, indexed |
-| created_at	| datetime |	not null |
-|updated_at |	datetime|	not null|
+| column_name | data_type |               details |
+|-------------|:---------:|----------------------:|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| user_id     | integer   | not null, indexed     |
+| create_at   | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 * `user_id` references `users`
 * index on `user_id`
 
 ## lists
-| column_name | data_type | details |
-| :---         |     :---:      |          ---: |
-| id   | integer     | not null, primary key    |
-| title	|string|	not null |
-| board_id	|integer|	not null, indexed |
-| previous_id	|integer|	not null |
-| next_id	|integer|	not null |
-| created_at	| datetime |	not null |
-| updated_at |	datetime|	not null|
+
+| column_name | data_type |               details |
+|-------------|:---------:|----------------------:|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| board_id    | integer   | not null, indexed     |
+| create_at   | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 * `board_id` references `boards`
 * index on `board_id`
 
 
 ## cards 
-| column_name | data_type | details |
-| :---         |     :---:      |          ---: |
-| id   | integer     | not null, primary key    |
-| title	|string|	not null |
-| description   | text     |    |
-| list_id    | integer       | not null, indexed|
-| previous_id | integer | not null |
-| next_id | integer | not null |
-| due_date | datetime |  |
-| create_at   | datetime      | not null   |
-| updated_at   | datetime      | not null   |
+| column_name | data_type |               details |
+|-------------|:---------:|----------------------:|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| description | text      |                       |
+| list_id     | integer   | not null, indexed     |
+| due_date    | datetime  |                       |
+| create_at   | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
 
 * `list_id` references `list`
 * index on `list_id`
@@ -57,14 +55,14 @@
 
 ## comments
 
-| column_name | data_type | details |
-| :---         |     :---:      |          ---: |
-| id   | integer     | not null, primary key    |
-| user_id	|integer|	not null, indexed|
-| card_id	|integer|	not null, indexed|
-| body	|text|	not null|
-| create_at   | datetime      | not null   |
-| updated_at   | datetime      | not null   |
+| column_name | data_type |               details |
+|-------------|:---------:|----------------------:|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| card_id     | integer   | not null, indexed     |
+| body        | text      |                       |
+| create_at   | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `user_id` references `user`
 * `card_id` references `card`
