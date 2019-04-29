@@ -1,2 +1,2 @@
 * `Root`
-..*`test`
+   *`test`
