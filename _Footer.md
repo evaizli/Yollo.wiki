@@ -1,4 +1,0 @@
-`Root`
-    *`App`
-        *`NavBar`
-        *`Main`
