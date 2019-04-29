@@ -1,2 +1,4 @@
-* `Root`
-   *`test`
+*`Root`
+    *`App`
+        *`NavBar`
+        *`Main`
