@@ -2,11 +2,12 @@
 
 ## Components
 
-*`Root`
-    *`App`
-        *`NavBar`
-        *`Main`
-        *`Footer`
+
+* `Root`
+    * `App`
+        * `NavBar`
+        * `Main`
+        * `Footer`
 
 ## Frontend Routes
 
