@@ -2,6 +2,8 @@ Welcome to the Yollo wiki!
 
 # Yollo Design Documents
 
+* [Yollo Live]()
+
 * [MVP List](https://github.com/evaizli/Yollo/wiki/MVP-list)
 * [Schema](https://github.com/evaizli/Yollo/wiki/Schema)
 * [Sample State](https://github.com/evaizli/Yollo/wiki/Sample-State)
