@@ -34,7 +34,7 @@
 | create_at   | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `user_id` references `users`
-* `board_id` references `boards
+* `board_id` references `boards`
 
 
 # `lists` 
