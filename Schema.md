@@ -24,6 +24,19 @@
 * `user_id` references `users`
 * index on `user_id`
 
+# `board_shares` 
+
+| column_name | data_type |               details |
+|-------------|:---------:|----------------------:|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| board_id    | integer   | not null, indexed     |
+| create_at   | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* `user_id` references `users`
+* `board_id` references `boards
+
+
 # `lists` 
 
 | column_name | data_type |               details |
