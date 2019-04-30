@@ -1,5 +1,5 @@
 # Database Schema
-# users 
+# `users` 
 | column_name     | data_type |                   details |
 |-----------------|:---------:|--------------------------:|
 | `id`            | integer   | not null, primary key     | 
@@ -11,7 +11,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-#boards 
+# `boards` 
 
 | column_name | data_type |               details |
 |-------------|:---------:|----------------------:|
@@ -23,7 +23,7 @@
 * `user_id` references `users`
 * index on `user_id`
 
-# lists 
+# `lists` 
 
 | column_name | data_type |               details |
 |-------------|:---------:|----------------------:|
@@ -35,7 +35,7 @@
 * `board_id` references `boards`
 * index on `board_id`
 
-#cards
+# `cards`
 | column_name | data_type |               details |
 |-------------|:---------:|----------------------:|
 | `id`        | integer   | not null, primary key |
@@ -48,7 +48,7 @@
 * `list_id` references `list`
 * index on `list_id`
 
-#comments
+# `comments`
 
 | column_name | data_type |               details |
 |-------------|:---------:|----------------------:|
@@ -62,3 +62,4 @@
 * `card_id` references `card`
 * index on `user_id`
 * index on `card_id`
+
