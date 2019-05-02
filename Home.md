@@ -2,7 +2,7 @@ Welcome to the Yollo wiki!
 
 # Yollo Design Documents
 
-[Yollo Live](https://github.com/evaizli/Yollo/wiki)
+[Yollo Live](https://yollo-live-mas.herokuapp.com/)
 
 * [MVP List](https://github.com/evaizli/Yollo/wiki/MVP-list)
 * [Schema](https://github.com/evaizli/Yollo/wiki/Schema)
